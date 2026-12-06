@@ -2773,7 +2773,7 @@ const allPlayers = [
     "team": "Phoenix Mercury",
     "position": "Player",
     "jersey": "12",
-    "age": 22,
+    "age": 23,
     "height": "5' 11\"",
     "college": "USC",
     "birthPlace": "Dallas, GA, USA",
