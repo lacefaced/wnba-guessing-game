@@ -421,7 +421,7 @@ const allPlayers = [
     "team": "New York Liberty",
     "position": "G",
     "jersey": "20",
-    "age": 28,
+    "age": 29,
     "height": "5' 11\"",
     "college": "Oregon",
     "birthPlace": "Walnut Creek, CA, USA",
