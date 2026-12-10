@@ -1909,7 +1909,7 @@ const allPlayers = [
     "team": "Atlanta Dream",
     "position": "Player",
     "jersey": "0",
-    "age": 21,
+    "age": 22,
     "height": "5' 7\"",
     "college": "",
     "birthPlace": "",
