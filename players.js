@@ -277,7 +277,7 @@ const allPlayers = [
     "team": "Indiana Fever",
     "position": "C",
     "jersey": "7",
-    "age": 24,
+    "age": 25,
     "height": "6' 5\"",
     "college": "South Carolina",
     "birthPlace": "St. Thomas, Virgin Islands",
