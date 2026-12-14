@@ -106,7 +106,7 @@ const allPlayers = [
     "college": "Notre Dame",
     "birthPlace": "Belmar, NJ, USA",
     "experience": 8,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3904576/marina-mabrey",
     "ppg": 20.8,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3904576.png"
@@ -282,7 +282,7 @@ const allPlayers = [
     "college": "South Carolina",
     "birthPlace": "St. Thomas, Virgin Islands",
     "experience": 4,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4432831/aliyah-boston",
     "ppg": 16.1,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4432831.png"
@@ -565,7 +565,7 @@ const allPlayers = [
     "team": "Portland Fire",
     "position": "C",
     "jersey": "17",
-    "age": 29,
+    "age": 30,
     "height": "6' 4\"",
     "college": "Iowa",
     "birthPlace": "Port Wing, WI, USA",
@@ -650,7 +650,7 @@ const allPlayers = [
     "college": "Baylor",
     "birthPlace": "Converse, TX, USA",
     "experience": 5,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4398776/nalyssa-smith",
     "ppg": 11.7,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398776.png"
@@ -698,7 +698,7 @@ const allPlayers = [
     "college": "Saint Joseph's",
     "birthPlace": "Broomall, PA, USA",
     "experience": 11,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/2529137/natasha-cloud",
     "ppg": 11.1,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2529137.png"
@@ -714,7 +714,7 @@ const allPlayers = [
     "college": "UConn",
     "birthPlace": "Raleigh, NC, USA",
     "experience": 9,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3142010/azura-stevens",
     "ppg": 10.6,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3142010.png"
@@ -752,6 +752,22 @@ const allPlayers = [
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5345325.png"
   },
   {
+    "id": "4398966",
+    "name": "Olivia Nelson-Ododa",
+    "team": "Houston Comets",
+    "position": "C",
+    "jersey": "10",
+    "age": 26,
+    "height": "6' 5\"",
+    "college": "UConn",
+    "birthPlace": "Winder, GA, USA",
+    "experience": 5,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4398966/olivia-nelson-ododa",
+    "ppg": 10.1,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398966.png"
+  },
+  {
     "id": "4398729",
     "name": "Emily Engstler",
     "team": "Portland Fire",
@@ -768,6 +784,22 @@ const allPlayers = [
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398729.png"
   },
   {
+    "id": "4433635",
+    "name": "Diamond Miller",
+    "team": "Houston Comets",
+    "position": "F",
+    "jersey": "1",
+    "age": 25,
+    "height": "6' 3\"",
+    "college": "Maryland",
+    "birthPlace": "Somerset, NJ, USA",
+    "experience": 4,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4433635/diamond-miller",
+    "ppg": 9.8,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433635.png"
+  },
+  {
     "id": "4433404",
     "name": "Cameron Brink",
     "team": "Los Angeles Sparks",
@@ -778,7 +810,7 @@ const allPlayers = [
     "college": "Stanford",
     "birthPlace": "Beaverton, OR, USA",
     "experience": 3,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433404/cameron-brink",
     "ppg": 9.5,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433404.png"
@@ -896,6 +928,22 @@ const allPlayers = [
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4068042.png"
   },
   {
+    "id": "3922628",
+    "name": "Kennedy Burke",
+    "team": "Houston Comets",
+    "position": "G",
+    "jersey": "25",
+    "age": 29,
+    "height": "6' 1\"",
+    "college": "UCLA",
+    "birthPlace": "Northridge, CA, USA",
+    "experience": 7,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/3922628/kennedy-burke",
+    "ppg": 8.8,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3922628.png"
+  },
+  {
     "id": "4257500",
     "name": "Cecilia Zandalasini",
     "team": "Golden State Valkyries",
@@ -938,7 +986,7 @@ const allPlayers = [
     "college": "Florida State",
     "birthPlace": "Madrid, Spain",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3910470/maria-conde",
     "ppg": 8.5,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3910470.png"
@@ -1018,7 +1066,7 @@ const allPlayers = [
     "college": "South Carolina",
     "birthPlace": "Toledo, OH, USA",
     "experience": 4,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4432832/zia-cooke",
     "ppg": 7.5,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4432832.png"
@@ -1038,6 +1086,22 @@ const allPlayers = [
     "profile": "https://www.espn.com/wnba/player/_/id/4899328/kaitlyn-chen",
     "ppg": 7.2,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4899328.png"
+  },
+  {
+    "id": "4703609",
+    "name": "Charlisse Leger-Walker",
+    "team": "Houston Comets",
+    "position": "G",
+    "jersey": "4",
+    "age": 25,
+    "height": "5' 10\"",
+    "college": "UCLA",
+    "birthPlace": "Waikato, New Zealand",
+    "experience": 0,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4703609/charlisse-leger-walker",
+    "ppg": 7.2,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4703609.png"
   },
   {
     "id": "4858656",
@@ -1070,6 +1134,22 @@ const allPlayers = [
     "profile": "https://www.espn.com/wnba/player/_/id/4704180/georgia-amoore",
     "ppg": 7.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4704180.png"
+  },
+  {
+    "id": "4433514",
+    "name": "Saniya Rivers",
+    "team": "Houston Comets",
+    "position": "G",
+    "jersey": "22",
+    "age": 23,
+    "height": "6' 1\"",
+    "college": "NC State",
+    "birthPlace": "Wilmington, NC, USA",
+    "experience": 2,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4433514/saniya-rivers",
+    "ppg": 6.9,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433514.png"
   },
   {
     "id": "4583144",
@@ -1290,7 +1370,7 @@ const allPlayers = [
     "college": "Stanford",
     "birthPlace": "Hobart, TAS, Australia",
     "experience": 8,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3913881/alanna-smith",
     "ppg": 6.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3913881.png"
@@ -1504,6 +1584,22 @@ const allPlayers = [
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2529047.png"
   },
   {
+    "id": "5105732",
+    "name": "Raegan Beers",
+    "team": "Houston Comets",
+    "position": "F",
+    "jersey": "15",
+    "age": 23,
+    "height": "6' 4\"",
+    "college": "Oklahoma",
+    "birthPlace": "Littleton, CO, USA",
+    "experience": 0,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/5105732/raegan-beers",
+    "ppg": 4.6,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5105732.png"
+  },
+  {
     "id": "4432830",
     "name": "Jordan Horston",
     "team": "Seattle Storm",
@@ -1530,10 +1626,26 @@ const allPlayers = [
     "college": "UConn",
     "birthPlace": "Huntington Beach, CA, USA",
     "experience": 6,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3917453/katie-lou-samuelson",
     "ppg": 4.4,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3917453.png"
+  },
+  {
+    "id": "5345319",
+    "name": "Nell Angloma",
+    "team": "Houston Comets",
+    "position": "F",
+    "jersey": "33",
+    "age": 20,
+    "height": "6' 1\"",
+    "college": "",
+    "birthPlace": "",
+    "experience": 0,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/5345319/nell-angloma",
+    "ppg": 4.3,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5345319.png"
   },
   {
     "id": "5209202",
@@ -1546,7 +1658,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5209202/nyadiew-puoch",
     "ppg": 4.3,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5209202.png"
@@ -1578,7 +1690,7 @@ const allPlayers = [
     "college": "South Carolina",
     "birthPlace": "Noblesville, IN, USA",
     "experience": 7,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4065760/tyasha-harris",
     "ppg": 4.1,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4065760.png"
@@ -1678,6 +1790,22 @@ const allPlayers = [
     "profile": "https://www.espn.com/wnba/player/_/id/2590093/kiah-stokes",
     "ppg": 3.6,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2590093.png"
+  },
+  {
+    "id": "4898898",
+    "name": "Gianna Kneepkens",
+    "team": "Houston Comets",
+    "position": "G",
+    "jersey": "5",
+    "age": 23,
+    "height": "5' 11\"",
+    "college": "UCLA",
+    "birthPlace": "Duluth, MN, USA",
+    "experience": 0,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4898898/gianna-kneepkens",
+    "ppg": 3.5,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4898898.png"
   },
   {
     "id": "5208985",
@@ -1882,7 +2010,7 @@ const allPlayers = [
     "college": "Maryland",
     "birthPlace": "Havre De Grace, MD, USA",
     "experience": 10,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3058895/brionna-jones",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3058895.png"
@@ -1914,7 +2042,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5209602/matilde-villa",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5209602.png"
@@ -1946,7 +2074,7 @@ const allPlayers = [
     "college": "Baylor",
     "birthPlace": "San Diego, CA, USA",
     "experience": 6,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4066548/dijonai-carrington",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4066548.png"
@@ -1962,7 +2090,7 @@ const allPlayers = [
     "college": "Texas A&M",
     "birthPlace": "Bamako, Mali",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433433/aicha-coulibaly",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433433.png"
@@ -1978,7 +2106,7 @@ const allPlayers = [
     "college": "Notre Dame",
     "birthPlace": "South Bend, IN, USA",
     "experience": 12,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/2491205/skylar-diggins",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2491205.png"
@@ -1994,7 +2122,7 @@ const allPlayers = [
     "college": "Tennessee",
     "birthPlace": "Detroit, MI, USA",
     "experience": 3,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433630/rickea-jackson",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433630.png"
@@ -2074,7 +2202,7 @@ const allPlayers = [
     "college": "UConn",
     "birthPlace": "Arlington, VA, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433790/azzi-fudd",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433790.png"
@@ -2138,7 +2266,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "Palermo, Italy",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5345473/costanza-verona",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5345473.png"
@@ -2218,7 +2346,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 4,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4790263/iliana-rupert",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4790263.png"
@@ -2238,6 +2366,102 @@ const allPlayers = [
     "profile": "https://www.espn.com/wnba/player/_/id/4398577/miela-sowah",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398577.png"
+  },
+  {
+    "id": "4433408",
+    "name": "Aaliyah Edwards",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "8",
+    "age": 24,
+    "height": "6' 3\"",
+    "college": "UConn",
+    "birthPlace": "Kingston, ON, Canada",
+    "experience": 3,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4433408/aaliyah-edwards",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433408.png"
+  },
+  {
+    "id": "2490553",
+    "name": "Brittney Griner",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "42",
+    "age": 36,
+    "height": "6' 9\"",
+    "college": "Baylor",
+    "birthPlace": "Houston, TX, USA",
+    "experience": 13,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/2490553/brittney-griner",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2490553.png"
+  },
+  {
+    "id": "5106232",
+    "name": "Ashlon Jackson",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "3",
+    "age": 22,
+    "height": "6' 0\"",
+    "college": "Duke",
+    "birthPlace": "China, TX, USA",
+    "experience": 0,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/5106232/ashlon-jackson",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5106232.png"
+  },
+  {
+    "id": "5208981",
+    "name": "Leila Lacan",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "47",
+    "age": 22,
+    "height": "5' 11\"",
+    "college": "",
+    "birthPlace": "Rodez, France",
+    "experience": 2,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/5208981/leila-lacan",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5208981.png"
+  },
+  {
+    "id": "4433792",
+    "name": "Rayah Marshall",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "13",
+    "age": 23,
+    "height": "6' 4\"",
+    "college": "USC",
+    "birthPlace": "Los Angeles, CA, USA",
+    "experience": 1,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4433792/rayah-marshall",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433792.png"
+  },
+  {
+    "id": "4433412",
+    "name": "Hailey Van Lith",
+    "team": "Houston Comets",
+    "position": "Player",
+    "jersey": "2",
+    "age": 25,
+    "height": "5' 9\"",
+    "college": "TCU",
+    "birthPlace": "Wenatchee, WA, USA",
+    "experience": 2,
+    "status": "Active",
+    "profile": "https://www.espn.com/wnba/player/_/id/4433412/hailey-van-lith",
+    "ppg": 0.0,
+    "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433412.png"
   },
   {
     "id": "4898383",
@@ -2458,7 +2682,7 @@ const allPlayers = [
     "college": "Vanderbilt",
     "birthPlace": "Sioux Falls, SD, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5106170/ndjakalenga-mwenentanda",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5106170.png"
@@ -2474,7 +2698,7 @@ const allPlayers = [
     "college": "Alabama",
     "birthPlace": "East Lansing, MI, USA",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4597509/aaliyah-nye",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4597509.png"
@@ -2490,7 +2714,7 @@ const allPlayers = [
     "college": "Maryland",
     "birthPlace": "Aurora, OH, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433808/shyanne-sellers",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433808.png"
@@ -2522,7 +2746,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5208984/elena-buenavida",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5208984.png"
@@ -2602,7 +2826,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5278237/anastasiia-olairi-kosu",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5278237.png"
@@ -2650,7 +2874,7 @@ const allPlayers = [
     "college": "Duke",
     "birthPlace": "Lagos, Nigeria",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4398589/elizabeth-balogun",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398589.png"
@@ -2778,7 +3002,7 @@ const allPlayers = [
     "college": "USC",
     "birthPlace": "Dallas, GA, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4698730/kara-dunn",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4698730.png"
@@ -2810,7 +3034,7 @@ const allPlayers = [
     "college": "Providence",
     "birthPlace": "Belgrade, Serbia",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3906769/jovana-nogic",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3906769.png"
@@ -2826,7 +3050,7 @@ const allPlayers = [
     "college": "Washington",
     "birthPlace": "Poway, CA, USA",
     "experience": 9,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/3065570/kelsey-plum",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3065570.png"
@@ -2906,7 +3130,7 @@ const allPlayers = [
     "college": "Alabama",
     "birthPlace": "Birmingham, AL, USA",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4703794/sarah-ashlee-barker",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4703794.png"
@@ -2922,7 +3146,7 @@ const allPlayers = [
     "college": "South Carolina",
     "birthPlace": "Ellenwood, GA, USA",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433795/sania-feagin",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433795.png"
@@ -2938,7 +3162,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "Ansbach, Germany",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4682797/luisa-geiselsoder",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4682797.png"
@@ -2970,7 +3194,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5346554/teja-oblak",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5346554.png"
@@ -3018,7 +3242,7 @@ const allPlayers = [
     "college": "Oregon",
     "birthPlace": "Northampton, England",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4433690/holly-winterburn",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4433690.png"
@@ -3050,7 +3274,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "Wellington, New Zealand",
     "experience": 7,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4420318/ezi-magbegor",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4420318.png"
@@ -3066,7 +3290,7 @@ const allPlayers = [
     "college": "Duke",
     "birthPlace": "Boston, MA, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5106222/taina-mair",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5106222.png"
@@ -3130,7 +3354,7 @@ const allPlayers = [
     "college": "",
     "birthPlace": "",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/5017605/kamila-borkowska",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/5017605.png"
@@ -3146,7 +3370,7 @@ const allPlayers = [
     "college": "USC",
     "birthPlace": "London, England",
     "experience": 6,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/2569044/temi-fagbenle",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2569044.png"
@@ -3162,7 +3386,7 @@ const allPlayers = [
     "college": "North Carolina",
     "birthPlace": "Lanham, MD, USA",
     "experience": 0,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4898548/maria-gakdeng",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4898548.png"
@@ -3194,7 +3418,7 @@ const allPlayers = [
     "college": "LSU",
     "birthPlace": "Chicago, IL, USA",
     "experience": 2,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4684384/aneesah-morrow",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4684384.png"
@@ -3226,7 +3450,7 @@ const allPlayers = [
     "college": "Oregon",
     "birthPlace": "Berlin, Germany",
     "experience": 4,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/4398768/nyara-sabally",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/4398768.png"
@@ -3242,7 +3466,7 @@ const allPlayers = [
     "college": "Syracuse",
     "birthPlace": "Newark, NJ, USA",
     "experience": 10,
-    "status": "Out",
+    "status": "Active",
     "profile": "https://www.espn.com/wnba/player/_/id/2988756/brittney-sykes",
     "ppg": 0.0,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/2988756.png"
