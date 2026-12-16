@@ -1701,7 +1701,7 @@ const allPlayers = [
     "team": "Minnesota Lynx",
     "position": "G",
     "jersey": "3",
-    "age": 27,
+    "age": 28,
     "height": "5' 11\"",
     "college": "Georgia",
     "birthPlace": "Charlotte, NC, USA",
