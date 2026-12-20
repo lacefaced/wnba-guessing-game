@@ -3189,7 +3189,7 @@ const allPlayers = [
     "team": "Portland Fire",
     "position": "Player",
     "jersey": "7",
-    "age": 35,
+    "age": 36,
     "height": "5' 8\"",
     "college": "",
     "birthPlace": "",
