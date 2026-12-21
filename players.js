@@ -10,7 +10,7 @@ const allPlayers = [
     "college": "South Carolina",
     "birthPlace": "Hopkins, SC, USA",
     "experience": 9,
-    "status": "Active",
+    "status": "Out",
     "profile": "https://www.espn.com/wnba/player/_/id/3149391/aja-wilson",
     "ppg": 26.2,
     "headshot": "https://a.espncdn.com/i/headshots/wnba/players/full/3149391.png"
