@@ -2581,7 +2581,7 @@ const allPlayers = [
     "team": "Las Vegas Aces",
     "position": "Player",
     "jersey": "5",
-    "age": 22,
+    "age": 23,
     "height": "5' 8\"",
     "college": "South Carolina",
     "birthPlace": "Miami, FL, USA",
