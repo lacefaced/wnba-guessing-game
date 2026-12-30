@@ -1909,7 +1909,7 @@ const allPlayers = [
     "team": "Washington Mystics",
     "position": "F",
     "jersey": "32",
-    "age": 24,
+    "age": 25,
     "height": "6' 4\"",
     "college": "UCLA",
     "birthPlace": "Des Plaines, IL, USA",
