@@ -805,7 +805,7 @@ const allPlayers = [
     "team": "Los Angeles Sparks",
     "position": "F",
     "jersey": "22",
-    "age": 24,
+    "age": 25,
     "height": "6' 4\"",
     "college": "Stanford",
     "birthPlace": "Beaverton, OR, USA",
